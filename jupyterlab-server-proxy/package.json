@@ -24,7 +24,7 @@
     "url": "https://github.com/jupyterhub/jupyter-server-proxy.git"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "clean": "rimraf lib",
     "prepare": "npm run clean && npm run build",
     "watch": "tsc -w"

@@ -3,5 +3,5 @@
 docs/_build
 node_modules
 dist
-.vscode
 package-lock.json
+config.bat
